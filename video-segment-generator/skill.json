@@ -1,0 +1,30 @@
+{
+  "name": "video-segment-generator",
+  "version": "1.2.0",
+  "description": "视频分段生成器 - 全自动流水线：逐段生成、尾帧衔接、智能续写、音频自动修复、自动拼接为长视频",
+  "author": {
+    "name": "User"
+  },
+  "license": "MIT",
+  "keywords": [
+    "video",
+    "segment",
+    "generation",
+    "concat",
+    "long-video",
+    "auto-pipeline",
+    "audio-fix"
+  ],
+  "instructions": "INSTRUCTIONS.md",
+  "interface": {
+    "displayName": "Video Segment Generator",
+    "shortDescription": "全自动分段生成并拼接长视频",
+    "longDescription": "用户输入多个分段提示词后，系统全自动流水线执行：逐段生成视频，每段自动提取上一段尾帧作为参考图，智能续写提示词保持叙事连贯，自动检测并修复音频采样率不一致问题，最终校验分辨率并拼接为完整长视频。全程无需用户中途确认，完成后直接交付成品。",
+    "developerName": "User",
+    "category": "AI & Creative",
+    "capabilities": [
+      "GenerateVideo",
+      "RunCommand"
+    ]
+  }
+}
