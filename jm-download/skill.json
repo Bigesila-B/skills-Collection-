@@ -1,0 +1,29 @@
+{
+  "name": "jm-download",
+  "version": "2.0.0",
+  "description": "下载禁漫天堂(JM/18comic)漫画，可按需导出为PDF、ZIP压缩包或合成长图并发送给用户，默认PDF",
+  "author": {
+    "name": "User"
+  },
+  "license": "MIT",
+  "keywords": [
+    "jm",
+    "comic",
+    "18comic",
+    "download",
+    "pdf",
+    "zip",
+    "long-image"
+  ],
+  "instructions": "SKILL.md",
+  "interface": {
+    "displayName": "JM Comic Download",
+    "shortDescription": "下载禁漫天堂漫画并导出为PDF/ZIP/长图",
+    "longDescription": "通过 /jm <漫画ID> [格式] 命令下载禁漫天堂(18comic)漫画，支持按用户选择导出为 PDF（默认）/ ZIP 压缩包 / 合成长图，完成后将文件发送给用户。",
+    "developerName": "User",
+    "category": "Tools",
+    "capabilities": [
+      "RunCommand"
+    ]
+  }
+}
